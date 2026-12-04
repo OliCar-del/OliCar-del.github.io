@@ -24,7 +24,7 @@ I designed ***ToastControl*** to turn a low-cost benchtop toaster oven into a re
 | Requirement | Design basis |
 | --- | --- |
 | Control | PID temperature control through one external SSR; profiles defined in firmware. |
-| Interface | Profile selection, target and actual temperature on an OLED; UP, DOWN and SELECT buttons, phase LEDs and a buzzer. |
+| Interface | Profile selection, target and actual temperature on an OLED; UP, DOWN and SELECT buttons, phase LEDs and a buzzer. The build I use leaves the OLED and buzzer off and reports setpoint and temperature over WiFi. |
 | Power | 5V USB-C input, with no mains voltage on the controller PCB. |
 | Construction | Fixed 100 × 100mm outline, two copper layers and footprints suitable for hand soldering. |
 | Cost | Total system budget below A$500, including the oven and external switching hardware. |
