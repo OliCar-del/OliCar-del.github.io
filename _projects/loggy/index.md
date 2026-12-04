@@ -24,7 +24,7 @@ redirect_from:   # older addresses for this page, kept working
   - /_projects/00_DAQlogger/
 ---
 
-<!-- TODO: constructed-board photos pending. Replace the placeholder filenames
+<!-- TODO: V2 and TOSLINK bench photos pending. Replace the placeholder filenames
      `sensor_board_constructed.jpg` and `toslink_bench.jpg` below with the real
      photo filenames once taken. -->
 
@@ -127,6 +127,9 @@ The V1 board was deliberately fabricated early, before the design was final. The
 
 V1 proved the concept where it mattered: the digital domain was fully functional — CH5-8 read accurately, the alarm indicators drove correctly, and the TOSLINK transceiver communicated. But the ±12V analog rails failed with a persistent short that would not hold voltage even bench-supplied with the regulator circuitry desoldered. Rather than continue debugging a flawed board, the time-risk favoured a redesign that attacked the suspected weaknesses directly:
 
+{% include image-gallery.html images="v1-sensor-board.jpg" height="550" caption="Figure 5: The fabricated V1 sensor board. Its digital side (MCU, ADC, alarm LED driver and TOSLINK) worked on this spin; the ±12V analog rails held a short that never cleared." %}
+
+
 | V2 Decision | Justification |
 | --- | --- |
 | MC34063AP switching regulators for ±12V | Immediately available; breadboarded and verified before layout this time |
@@ -136,9 +139,9 @@ V1 proved the concept where it mattered: the digital domain was fully functional
 | Smaller board outline (within 100mm) | ~$10 cheaper — drops a PCB price tier and buys BOM headroom |
 | Silkscreen, fiducial and test point overhaul | Self-documenting on the bench — every rail, terminal and connector labelled; fiducials for assembly alignment |
 
-{% include image-gallery.html images="AltiumRender.jpg" height="550" caption="Figure 5: V2 Altium render. Input terminal blocks and current source outputs on the left edge, labelled alarm LED banks per channel on the right, ±12V switching supplies bottom, TOSLINK socket and receive tuning top." %}
+{% include image-gallery.html images="AltiumRender.jpg" height="550" caption="Figure 6: V2 Altium render. Input terminal blocks and current source outputs on the left edge, labelled alarm LED banks per channel on the right, ±12V switching supplies bottom, TOSLINK socket and receive tuning top." %}
 
-{% include image-gallery.html images="CopperArt.png" height="500" caption="Figure 6: V2 copper artwork. Analog signal chain kept clear of the switching supplies; power, communication and signal nets labelled on silkscreen." %}
+{% include image-gallery.html images="CopperArt.png" height="500" caption="Figure 7: V2 copper artwork. Analog signal chain kept clear of the switching supplies; power, communication and signal nets labelled on silkscreen." %}
 
 The V2 board was fully functional: all eight channels, alarm indication, and TOSLINK communication with the control unit.
 

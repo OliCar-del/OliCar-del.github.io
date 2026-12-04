@@ -63,6 +63,14 @@ The board includes removable power links, rail test points and a 30-hole prototy
 
 An optional XIAO ESP32C6 socket connects through normally unfitted links. It provides an alternative route to UART, the SSR drive and two phase LEDs. Its limited connections make it a useful modification option without treating it as a second, complete oven controller.
 
+## Assembled Board
+
+I hand-soldered the rev E board with an iron and inspected every joint under a digital microscope. I then brought it up link by link in the order printed on the silkscreen, checking each rail before fitting the next. The firmware runs on the finished board.
+
+I left the OLED, buzzer and XIAO socket off the build I use. The controller publishes the setpoint and measured temperature over WiFi instead.
+
+{% include image-gallery.html images="assembled-board.jpg" height="600" caption="The assembled rev E board running from USB-C, built without the OLED, buzzer and XIAO socket." %}
+
 ## Design Lessons
 
 The layout tied pin assignment to component placement: moving a function to another suitable GPIO can remove a crossing without cutting the ground plane. The OLED jumpers address a different practical issue, where a common controller name does not guarantee a common module pinout.
