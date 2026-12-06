@@ -15,7 +15,8 @@ skills:
 tags: [Analog front end, PCB (Altium), STM32, Optical link]   # short labels on the project card
 areas: [pcb, embedded]   # filter buttons: power, pcb, embedded, control, rf, software
 order: 1   # position on the site, lowest first
-image: /projects/loggy/AltiumRender.jpg
+image: /projects/loggy/hero.jpg
+image_alt: The fabricated V1 loggy sensor board on a workbench, showing the STM32 microcontroller, trimmers and analog front-end parts.
 thumb: /projects/loggy/thumb.webp
 permalink: /projects/loggy/
 redirect_from:   # older addresses for this page, kept working

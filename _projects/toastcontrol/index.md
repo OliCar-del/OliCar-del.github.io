@@ -11,9 +11,9 @@ skills:
 tags: [PCB Design, ESP32-C6, Reflow, Temperature Control]
 areas: [pcb, embedded, control]
 order: 5.5
-image: /projects/toastcontrol/board-angled.jpg
+image: /projects/toastcontrol/hero.jpg
 thumb: /projects/toastcontrol/thumb.webp
-image_alt: Angled KiCad render of the ToastControl PCB, showing the ESP32-C6 module, thermocouple input and heater-control connections.
+image_alt: The assembled ToastControl board powered from USB-C, showing the ESP32-C6 module, control buttons and power switch.
 permalink: /projects/toastcontrol/
 ---
 
