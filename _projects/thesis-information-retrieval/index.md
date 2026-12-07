@@ -14,7 +14,6 @@ skills:
 
 tags: [NLP, Neural ranking, Python]   # short labels on the project card
 areas: [software]   # filter buttons: power, pcb, embedded, control, rf, software
-order: 3   # position on the site, lowest first
 image: /projects/thesis-information-retrieval/fighead.png
 thumb: /projects/thesis-information-retrieval/thumb.webp
 permalink: /projects/thesis-information-retrieval/

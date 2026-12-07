@@ -9,7 +9,6 @@ skills:
   - Automotive 12V Systems
 tags: [LiFePO4, BMS, 12V systems]   # short labels on the project card
 areas: [power]   # filter buttons: power, pcb, embedded, control, rf, software
-order: 7   # position on the site, lowest first
 image: /projects/lifepo4-battery/batt.jpg
 thumb: /projects/lifepo4-battery/thumb.webp
 permalink: /projects/lifepo4-battery/

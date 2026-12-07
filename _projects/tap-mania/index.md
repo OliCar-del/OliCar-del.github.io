@@ -13,7 +13,6 @@ skills:
 
 tags: [PCB (Altium), STM32, Battery power, I2S audio]   # short labels on the project card
 areas: [pcb, embedded, power]   # filter buttons: power, pcb, embedded, control, rf, software
-order: 2   # position on the site, lowest first
 image: /projects/tap-mania/mainpicture2.jpg
 thumb: /projects/tap-mania/thumb.webp
 permalink: /projects/tap-mania/

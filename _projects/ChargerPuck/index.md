@@ -11,7 +11,6 @@ skills:
   - Reflow Assembly & Hardware Debugging
 tags: [PCB Design, ESP32, USB Power, Reflow Assembly]
 areas: [pcb, embedded, power]
-order: 5
 image: /projects/ChargerPuck/charger_puck_fabircated+top.png
 thumb: /projects/ChargerPuck/charger_puck_fabircated+top.png
 image_alt: Top-side KiCad render of Charger Puck, showing ten USB ports, local controls, buck-converter stages and the battery input terminal.

@@ -25,7 +25,8 @@ wsl bash scripts/check.sh
 ## Adding a project
 
 1. Make a folder `_projects/short-name/` and copy `Reference/template.md` into it as `index.md`.
-   The folder name becomes the page address (`/projects/short-name/`); `order:` sets its position.
+   The folder name becomes the page address (`/projects/short-name/`). Add the folder name to
+   `_data/project_order.yml` where you want its card; that file sets the order of every project.
 2. Put the project's images, videos and PDFs in the same folder and fill in the template:
    `tags:` are the 3-4 short labels on the card, `areas:` decides which filter buttons show it.
 3. Run `python scripts/optimize_images.py short-name`. It shrinks oversized photos, converts heavy

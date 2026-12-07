@@ -10,7 +10,6 @@ skills:
   - Protection & Thermal Design
 tags: [MPPT, Buck-boost, Circuit Design, ESP32]
 areas: [power, embedded]
-order: 3
 image: /projects/mppt/power-stage-schematic.webp
 image_alt: Revision 2 four-switch buck-boost power-stage schematic.
 thumb: /projects/mppt/power-stage-schematic.webp

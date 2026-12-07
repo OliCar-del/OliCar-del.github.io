@@ -11,7 +11,6 @@ skills:
 
 tags: [Power path, USB-C, PCB (Altium), LTspice]   # short labels on the project card
 areas: [power, pcb]   # filter buttons: power, pcb, embedded, control, rf, software
-order: 6   # position on the site, lowest first
 image: /projects/usb-lipo/constructed.jpeg
 thumb: /projects/usb-lipo/thumb.webp
 permalink: /projects/usb-lipo/

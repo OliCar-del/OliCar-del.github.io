@@ -1,0 +1,16 @@
+# Order of the project cards on the home page and the Projects page, top to bottom.
+# Each line is a project's folder name in _projects/. Move a line up or down to reorder.
+# A project left off this list still shows, after these, in alphabetical order of folder name.
+- loggy
+- tap-mania
+- mppt
+- thesis-information-retrieval
+- toastcontrol
+- defender-rebuild
+- ChargerPuck
+- lifepo4-battery
+- usb-lipo
+- pid-lander
+- pid-reflow
+- adsb-antenna
+- pathword

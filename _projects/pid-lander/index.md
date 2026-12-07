@@ -14,7 +14,6 @@ skills:
 
 tags: [PID control, Bode / root locus, C]   # short labels on the project card
 areas: [control, software]   # filter buttons: power, pcb, embedded, control, rf, software
-order: 4   # position on the site, lowest first
 image: /projects/pid-lander/dashboard.png
 thumb: /projects/pid-lander/thumb.webp
 permalink: /projects/pid-lander/

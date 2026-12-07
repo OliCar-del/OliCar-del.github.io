@@ -10,7 +10,6 @@ skills:
   - Fault Analysis & Hardware Interlocks
 tags: [PCB Design, ESP32-C6, Reflow, Temperature Control]
 areas: [pcb, embedded, control]
-order: 5.5
 image: /projects/toastcontrol/hero.jpg
 thumb: /projects/toastcontrol/thumb.webp
 image_alt: The assembled ToastControl board powered from USB-C, showing the ESP32-C6 module, control buttons and power switch.

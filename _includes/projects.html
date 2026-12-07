@@ -1,5 +1,24 @@
 <!-- SECTION 3: project -->
-{%- assign projects = site.projects | sort: "order", "last" %}
+{%- comment -%}
+  Card order comes from _data/project_order.yml (folder names, top to bottom).
+  Projects not listed there follow, in alphabetical order of folder name.
+{%- endcomment -%}
+{%- assign projects = "" | split: "" -%}
+{%- assign listed_paths = "" | split: "" -%}
+{%- for folder in site.data.project_order -%}
+  {%- assign project_path = "_projects/" | append: folder | append: "/index.md" -%}
+  {%- assign project = site.projects | where: "path", project_path | first -%}
+  {%- if project -%}
+    {%- assign projects = projects | push: project -%}
+    {%- assign listed_paths = listed_paths | push: project_path -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign all_projects = site.projects | sort: "path" -%}
+{%- for project in all_projects -%}
+  {%- unless listed_paths contains project.path -%}
+    {%- assign projects = projects | push: project -%}
+  {%- endunless -%}
+{%- endfor %}
 <section id="projects" class="project-grid-section">
     <h2>Projects</h2>
 

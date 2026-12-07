@@ -9,7 +9,6 @@ skills:
   - Numerical Verification & Configuration Control
 tags: [RF, NEC2 modelling, S-parameters]   # short labels on the project card
 areas: [rf]   # filter buttons: power, pcb, embedded, control, rf, software
-order: 8   # position on the site, lowest first
 image: /projects/adsb-antenna/input_match.png
 thumb: /projects/adsb-antenna/thumb.webp
 permalink: /projects/adsb-antenna/

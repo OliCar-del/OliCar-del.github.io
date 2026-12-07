@@ -14,7 +14,6 @@ skills:                      # full list, shown on the project page
   - Another skill
 tags: [Short label, Another, Third]   # 3-4 short labels on the project card
 areas: [power, pcb]          # filter buttons: power, pcb, embedded, control, rf, software
-order: 9                     # position on the site, lowest first (decimals like 2.5 slot in between)
 image: /projects/folder-name/main-photo.jpg   # page header and link-preview picture
 permalink: /projects/folder-name/             # the page's address: don't change it once shared
 # published: false                            # uncomment to keep a draft off the live site

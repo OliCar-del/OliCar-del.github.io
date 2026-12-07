@@ -9,7 +9,6 @@ skills:
   - Input validation and automated testing
 tags: [JavaScript, WebSockets, Game development]
 areas: [software]
-order: 9
 image: /projects/pathword/pathword-gameplay.png
 image_alt: Pathword two-player match with a five-by-five letter board, player scores and word-claim history.
 thumb: /projects/pathword/pathword-gameplay.png

@@ -14,7 +14,6 @@ skills:
 
 tags: [Smith predictor, Thermal model, C]   # short labels on the project card
 areas: [control, software]   # filter buttons: power, pcb, embedded, control, rf, software
-order: 5   # position on the site, lowest first
 image: /projects/pid-reflow/console.png
 thumb: /projects/pid-reflow/thumb.webp
 permalink: /projects/pid-reflow/
