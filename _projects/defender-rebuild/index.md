@@ -13,7 +13,7 @@ skills:
   - CAD (Onshape)
 tags: [Suspension, Tooling, Fabrication]   # short labels on the project card
 areas: [mechanical]   # filter buttons: power, pcb, embedded, control, rf, software, mechanical
-image: /projects/defender-rebuild/bed-finished.jpg
+image: /projects/defender-rebuild/axle-strap.jpg
 thumb: /projects/defender-rebuild/thumb.webp
 permalink: /projects/defender-rebuild/
 ---
