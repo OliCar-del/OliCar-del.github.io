@@ -4,21 +4,23 @@ title: MPPT Solar Charger - Revision 2
 description: A four-switch buck-boost solar charger for the LiFePO4 auxiliary battery in my Defender, with BQ25756 charge regulation, ESP32-C6 supervision and revised protection circuitry.
 skills:
   - Power Electronics & Battery Charging
-  - Schematic Capture (KiCad)
+  - Schematic Capture & PCB Layout (KiCad)
   - Component Selection & Tolerance Analysis
   - Embedded Supervision (ESP32-C6)
   - Protection & Thermal Design
-tags: [MPPT, Buck-boost, Circuit Design, ESP32]
-areas: [power, embedded]
-image: /projects/mppt/power-stage-schematic.webp
-image_alt: Revision 2 four-switch buck-boost power-stage schematic.
-thumb: /projects/mppt/power-stage-schematic.webp
+tags: [MPPT, Buck-boost, PCB (KiCad), ESP32]
+areas: [power, pcb, embedded]
+image: /projects/mppt/hero.jpg
+image_alt: KiCad render of the revision 2 MPPT charger board, showing the solar and battery terminals, blade fuses, bulk capacitors and buck-boost inductor.
+thumb: /projects/mppt/thumb.webp
 permalink: /projects/mppt/
 ---
 
 ## Project Overview
 
 I designed this charger for the [314Ah LiFePO4 auxiliary battery in my Defender](/projects/lifepo4-battery/). The battery supplies the fridge and other equipment on camping trips; the charger replenishes it from a 200W solar panel. Revision 2 extends the original design with ESP32 monitoring and control, revised charge settings and changes to the protection and thermal design.
+
+{% include image-gallery.html images="board-angled.webp" height="560" caption="KiCad render of the revision 2 board. The layout is routed; the board has not been built yet." %}
 
 ## Design Requirements
 
@@ -40,6 +42,8 @@ The BQ25756 controls the four-switch bridge and charge regulation. I chose a buc
 Power passes through the panel fuse and LM5050 ideal-diode stage into the input capacitor bank, then through the bridge and output-current shunt to the battery-side fuse. The input blocking stage prevents the battery feeding back towards the panel. The external BMS remains responsible for cell-level protection and balancing.
 
 {% include image-gallery.html images="power-stage-schematic.webp" height="550" caption="Revision 2 power-stage schematic: the four-switch bridge, inductor and capacitor banks." %}
+
+{% include image-gallery.html images="power-stage-render.webp" height="520" caption="The same circuit on the board: U2 and U3 form the buck leg to the left of the inductor, U4 and U5 the boost leg to the right. The two current shunts sit above the inductor and beside the output capacitors." %}
 
 The ESP32-C6 is connected to the charger over I²C for configuration and telemetry, with additional connections for the user interface. The charger IC executes the MPPT algorithm after the ESP32 enables it; MPPT is disabled at reset. Charge regulation itself does not require the ESP32 to generate PWM or execute a control loop.
 
@@ -72,6 +76,18 @@ The output ceramics C17 and C19 were subsequently changed to flexible-terminatio
 Estimated dissipation of around 10W at full input led me to specify a metal case and heatsinks in place of the original plastic enclosure. The enclosure choice also introduced the need for an antenna exit and deliberate isolation from board ground.
 
 I also revised the fan circuit. Its capacitor originally sat across the switched fan terminals, so the low-side MOSFET charged it at switch-on. Moving the capacitor return to ground made it supply decoupling. With that change, the BSS138 was retained for the intended small blower.
+
+## Board Layout
+
+The charger fits on a 102 × 102mm six-layer board with 2oz copper on the outer layers. Power enters at the top left and leaves at the top right, passing through the panel fuse, ideal diode, input capacitors, bridge and battery fuse on the way. The BQ25756 sits directly below the inductor, close to the gates it drives and the shunts it measures. Buttons, logic connectors and the 3.3V supply are kept to the lower and right-hand edges.
+
+{% include image-gallery.html images="board-top.webp" height="700" caption="Top side: solar input at the upper left, battery output at the upper right, and the charger IC below the inductor. The box at the lower left gives the ratings, fuse sizes and precharge step." %}
+
+The ESP32-C6 module is on the underside with the USB-C port and the ESD protection for the external connectors. It uses a coaxial antenna connector, so the antenna can sit outside the metal case. The marked heatsink area covers copper connected to the switching nodes, so the silkscreen warns that the heatsink must be insulated from it.
+
+{% include image-gallery.html images="board-bottom.webp" height="700" caption="Underside: the ESP32-C6, USB-C port and heatsink area, with block diagrams of the power path and 3.3V supply." %}
+
+I also laid the board out for bring-up and fault-finding. Each of the 58 test points has its net name printed beside it, and a table on the underside lists which pairs to probe for gate drive and current. Links allow sections of the 3.3V supply to be isolated. The precharge step for the battery-side fuse is printed on the board alongside the fuse ratings.
 
 ## Design References
 
